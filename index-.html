@@ -1,0 +1,236 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hinisys | Coming Soon</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    min-height: 100vh;
+    color: white;
+    background: #071526;
+    overflow: hidden;
+}
+
+.container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 25px;
+    position: relative;
+    background:
+      radial-gradient(circle at 15% 20%, #123b60 0, transparent 35%),
+      radial-gradient(circle at 85% 80%, #164d66 0, transparent 35%),
+      linear-gradient(135deg, #071526, #102b43);
+}
+
+.content {
+    max-width: 750px;
+    position: relative;
+    z-index: 2;
+}
+
+.logo {
+    font-size: 48px;
+    font-weight: 800;
+    letter-spacing: 5px;
+    margin-bottom: 45px;
+}
+
+.logo span {
+    color: #20c7d9;
+}
+
+.tag {
+    display: inline-block;
+    padding: 10px 22px;
+    border: 1px solid #20c7d9;
+    color: #20c7d9;
+    border-radius: 30px;
+    font-size: 13px;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+h1 {
+    font-size: clamp(38px, 7vw, 68px);
+    line-height: 1.15;
+    margin-bottom: 20px;
+}
+
+h1 span {
+    color: #20c7d9;
+}
+
+.description {
+    color: #c2d1dc;
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 35px;
+}
+
+.loader {
+    display: flex;
+    justify-content: center;
+    gap: 9px;
+    margin: 30px 0;
+}
+
+.loader span {
+    width: 11px;
+    height: 11px;
+    background: #20c7d9;
+    border-radius: 50%;
+    animation: bounce 1s infinite alternate;
+}
+
+.loader span:nth-child(2) {
+    animation-delay: .2s;
+}
+
+.loader span:nth-child(3) {
+    animation-delay: .4s;
+}
+
+@keyframes bounce {
+    to {
+        transform: translateY(-12px);
+        opacity: .4;
+    }
+}
+
+.contact {
+    margin-top: 35px;
+    color: #d3e0e9;
+    font-size: 15px;
+}
+
+.contact a {
+    display: inline-block;
+    margin-top: 12px;
+    color: #20c7d9;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.contact a:hover {
+    color: white;
+}
+
+.footer {
+    position: absolute;
+    bottom: 22px;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    color: #8195a7;
+    font-size: 13px;
+    z-index: 2;
+}
+
+.circle {
+    position: absolute;
+    border: 1px solid rgba(32,199,217,.15);
+    border-radius: 50%;
+}
+
+.circle.one {
+    width: 350px;
+    height: 350px;
+    top: -120px;
+    right: -100px;
+}
+
+.circle.two {
+    width: 250px;
+    height: 250px;
+    bottom: -100px;
+    left: -70px;
+}
+
+@media(max-width:600px) {
+    .logo {
+        font-size: 36px;
+        margin-bottom: 35px;
+    }
+
+    .description {
+        font-size: 15px;
+    }
+
+    .footer {
+        font-size: 11px;
+        padding: 0 10px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="circle one"></div>
+    <div class="circle two"></div>
+
+    <div class="content">
+
+        <div class="logo">
+            HINI<span>SYS</span>
+        </div>
+
+        <div class="tag">COMING SOON</div>
+
+        <h1>
+            We're Building<br>
+            Something <span>Amazing.</span>
+        </h1>
+
+        <p class="description">
+            Our website is currently under construction.
+            We're working hard to bring you a fresh digital
+            experience. Stay connected with us!
+        </p>
+
+        <div class="loader">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+
+        <div class="contact">
+            For enquiries and business opportunities
+            <br>
+            <a href="mailto:mohan@hinisys.com">
+                ✉ mohan@hinisys.com
+            </a>
+        </div>
+
+    </div>
+
+    <div class="footer">
+        © <span id="year"></span> Hinisys. All Rights Reserved.
+        | Website Coming Soon
+    </div>
+
+</div>
+
+<script>
+document.getElementById("year").textContent =
+    new Date().getFullYear();
+</script>
+
+</body>
+</html>
